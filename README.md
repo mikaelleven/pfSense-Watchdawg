@@ -45,6 +45,11 @@ Create the overlay from [`config/usr/local/etc/pfsense-script-secrets.conf.examp
 
 The real overlay is ignored by Git and must never be committed. Store its values in separate secure storage. The example contains placeholders only.
 
+## License
+
+This project is licensed under the MIT License. See [`LICENSE`](LICENSE) for
+the complete license text.
+
 ## Limitations
 
 - The repository does not include a Windows backup or merge utility.
